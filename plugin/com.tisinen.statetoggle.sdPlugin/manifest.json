@@ -1,0 +1,32 @@
+{
+    "Name": "State Toggle",
+    "Version": "0.1.0.0",
+    "Author": "tisinen",
+    "Description": "Toggle between two commands based on the result of a state command",
+    "Icon": "icons/plugin",
+
+    "Category": "State Toggle",
+    "CategoryIcon": "icons/plugin",
+
+    "CodePath": "opendeck-statetoggle",
+    "CodePathLin": "opendeck-statetoggle",
+
+    "OS": [{ "Platform": "linux", "MinimumVersion": "5.0" }],
+
+    "Actions": [
+        {
+            "Name": "State Toggle",
+            "UUID": "com.tisinen.statetoggle.toggle",
+            "Icon": "icons/plugin",
+            "Tooltip": "Run one of two commands depending on a state command; shows the live state",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "PropertyInspectorPath": "property_inspector/plugin.html",
+            "States": [
+                { "Name": "Off", "Image": "icons/off", "Title": "" },
+                { "Name": "On", "Image": "icons/on", "Title": "" }
+            ]
+        }
+    ]
+}

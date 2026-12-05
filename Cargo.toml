@@ -1,0 +1,15 @@
+[package]
+name = "opendeck-statetoggle"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+openaction = "2.8"
+log = "0.4"
+simplelog = "0.12"
+serde = { version = "1.0", features = ["derive"] }
+tokio = { version = "1.48", features = ["full"] }
+
+[profile.release]
+strip = true
+lto = true

@@ -1,0 +1,9 @@
+{
+  "defaults": {
+    "on_command": "",
+    "off_command": "",
+    "state_command": "",
+    "interval": 5
+  },
+  "out": "../plugin/com.tisinen.statetoggle.sdPlugin/property_inspector/plugin.html"
+}
