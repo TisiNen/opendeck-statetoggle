@@ -139,3 +139,7 @@ The project layout:
 
 This project was developed with the help of AI coding assistants (Claude by Anthropic), which were used to
 write and restructure parts of the code and documentation.
+
+## License
+
+See [LICENSE](./LICENSE).
